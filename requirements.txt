@@ -1,0 +1,20 @@
+pyzmq>=25.0
+numpy>=1.24
+opencv-python>=4.8
+scipy>=1.11
+flask>=3.0
+flask-socketio>=5.3
+pyserial>=3.5
+onnxruntime>=1.16
+Pillow>=10.0
+scikit-image>=0.21
+matplotlib>=3.7
+pyyaml>=6.0
+dataclasses-json>=0.6
+# ASR / TTS (语音控制)
+sounddevice>=0.4.6
+edge-tts>=6.1
+pyttsx3>=2.90
+# 以下为可选, 按需安装:
+# funasr>=1.0       # FunASR Paraformer 中文离线识别
+# openai-whisper     # Whisper 多语言识别
